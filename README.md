@@ -2,7 +2,7 @@
 AFK fake players: tab list entry, body with hologram, LuckPerms rank. Only admins can move them.
 
 ## Needs
-- Paper 26.3 or newer, Java 25
+- Paper 1.21.11, Java 25 or newer
 - PacketEvents 2.15.0+ (required)
 - LuckPerms (only for ranks)
 
